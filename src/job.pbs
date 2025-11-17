@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -q default
+#PBS -N dsyevr
+#PBS -W group_list=x-ccast-prj-krjevski
+#PBS -l select=1:mem=280gb:ncpus=32:ompthreads=32
+#PBS -l walltime=168:00:00
+#PBS -j oe
+
+module load compiler/2023.0.0
+module load mkl/latest
+
+sleep 8
+
+cd $PBS_O_WORKDIR
+
+# compile once, then run any time 
+# ifx -mcmodel=large -i8 -O3 -qopenmp -qmkl=parallel gauge_mc_dsyevd.f90 -o gauge_mc_dsyevd 
+
+# test on symmetric postive definite matrix of size <n> 
+# ./gauge_mc_dsyevd --test <n> 
+
+# run with input parameters and files:
+# input: <t> <v1> <v2> ad2a_file wAcount_file Mfcount_file Mf_file 
+./gauge_mc_dsyevd 4 1 800 ad2a wAlength_Nt42T03 Mfcount Mf_f 

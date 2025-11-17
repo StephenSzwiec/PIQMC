@@ -1,0 +1,57 @@
+Running gauge_mc_dsyev...
+Monitoring memory for PID 381042 (gauge_mc_dsyev)
+ Running with                      8  OpenMP threads.
+ Running test mode with n =                  10000
+ Generated SPD test matrix of size                  10000  with sparsity ~1%.
+ Solving dense eigenvalue problem with DSYEV for all                 10000 
+  eigenvalues.
+ Eigendecomposition completed in    77.5131981372833       seconds.
+ Successfully computed all                  10000  eigenvalues.
+                     0
+ Orthonormality check completed with                      0  warnings.
+ orthocheck is written
+ Generated                4000000  uniform random numbers using RANLUX.
+ Gauge Monte Carlo sampling completed successfully.
+gauge_mc_dsyev completed.
+Running gauge_mc_dsyevd...
+Monitoring memory for PID 381293 (gauge_mc_dsyevd)
+ Running with                      8  OpenMP threads.
+ Running test mode with n =                  10000
+ Generated SPD test matrix of size                  10000  with sparsity ~1%.
+ Solving dense eigenvalue problem with DSYEVD for all                 10000 
+  eigenvalues.
+ Allocated DSYEVD workspaces:\n lwork =              200061001 , liwork = 
+                 50013
+ Eigendecomposition completed in    43.7261378765106       seconds.
+ Successfully computed all                  10000  eigenvalues.
+                     0
+ Orthonormality check completed with                      0  warnings.
+ orthocheck is written
+ rand. number used to start ranlux =   0.1434127    
+ RANLUX initialization:    359213696
+ RANLUX default luxury level:            3 p =  223
+ Gauge Monte Carlo sampling completed successfully.
+gauge_mc_dsyevd completed.
+Running gauge_mc_dsyevr...
+Monitoring memory for PID 381327 (gauge_mc_dsyevr)
+ Running with                      8  OpenMP threads.
+ Running test mode with n =                  10000
+ Generated SPD test matrix of size                  10000  with sparsity ~1%.
+ Solving dense eigenvalue problem with DSYEVR for all                 10000 
+  eigenvalues.
+ Eigendecomposition completed in    73.0696940422058       seconds.
+ Successfully computed all                  10000  eigenvalues.
+                     0
+ Orthonormality check completed with                      0  warnings.
+ orthocheck is written
+ rand. number used to start ranlux =   0.4500053    
+ RANLUX initialization:    455532608
+ RANLUX default luxury level:            3 p =  223
+ Gauge Monte Carlo sampling completed successfully.
+gauge_mc_dsyevr completed.
+gauge_mc_dsyev max memory usage: 381042 KB
+gauge_mc_dsyev max virtual memory usage: 67338.00 KB
+gauge_mc_dsyevd max memory usage: 381293 KB
+gauge_mc_dsyevd max virtual memory usage: 69800.00 KB
+gauge_mc_dsyevr max memory usage: 381327 KB
+gauge_mc_dsyevr max virtual memory usage: 9860.00 KB
